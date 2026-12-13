@@ -6,10 +6,10 @@ A small ASP.NET Core (.NET 9) API that uses the built-in Identity API endpoints,
 
 `AddIdentityApiEndpoints<IdentityUser>()` plus `MapIdentityApi<IdentityUser>()` expose the standard endpoints:
 
-- `POST /register` — create a user
-- `POST /login` — returns an access token and a refresh token
-- `POST /refresh` — exchange a refresh token for a new access token
-- `/manage/info` — read and update the current user's profile
+- `POST /register` - create a user
+- `POST /login` - returns an access token and a refresh token
+- `POST /refresh` - exchange a refresh token for a new access token
+- `/manage/info` - read and update the current user's profile
 - `/manage/2fa`, `/forgotPassword`, `/resetPassword`, `/confirmEmail`, `/resendConfirmationEmail`
 
 Users and tokens are stored through EF Core with SQL Server. The OpenAPI document is served at `/openapi/v1.json` and Swagger UI is mounted at the site root.
